@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://www.ideasweb.com.pe/Administracion/" />
-<link rel="amphtml" href="https://blinding-lights.jw-on-top.com/" />
+<link rel="amphtml" href="https://ideaswebamp.pages.dev/" />
 <link rel="alternate" href="https://www.ideasweb.com.pe/Administracion/" hreflang="ar" />
 <link rel="alternate" href="https://www.ideasweb.com.pe/Administracion/" hreflang="ru" />
 <meta name="description" content="Sari4D adalah situs toto slot online terpercaya dengan pilihan permainan lengkap, pasaran terbaik, dan sistem aman. Daftar sekarang dan nikmati pengalaman bermain yang cepat serta nyaman.">
@@ -3154,9 +3154,9 @@ fbq('track', 'PageView');
 
 </style>
                           <div class="n-columns-2">
-                                <a href="https://blinding-lights.jw-on-top.com/" rel="nofollow noreferrer"
+                                <a href="https://ideaswebamp.pages.dev/" rel="nofollow noreferrer"
                                  class="login">LOGIN</a>
-                               <a href="https://blinding-lights.jw-on-top.com/" rel="nofollow noreferrer"
+                               <a href="https://ideaswebamp.pages.dev/" rel="nofollow noreferrer"
                                   class="register">DAFTAR</a>
                                 </div>
                              </div>
@@ -3401,7 +3401,7 @@ fbq('track', 'PageView');
                                     </div><!-- /.product-wishlist-compare-wrap -->
                                 </div><!-- /.product-wishlist-wrapper -->
                                 <div class="product-band-wrapper">
-                                                                            <a href="https://blinding-lights.jw-on-top.com/">
+                                                                            <a href="https://ideaswebamp.pages.dev/">
                                             <img src="https://jipp.org/pictures/favrtpslot.gif" alt="SARI4D">
                                         </a>
                                                                     </div><!-- /.product-band-wrapper -->
@@ -3499,7 +3499,7 @@ fbq('track', 'PageView');
 
                                         
                                         <a
-  href="https://blinding-lights.jw-on-top.com/"
+  href="https://ideaswebamp.pages.dev/"
   target="_blank"
   rel="nofollow noopener noreferrer"
   class="btn btn-block btn-lg raised cart-submit product-add-to-cart"
@@ -5824,13 +5824,11 @@ fbq('track', 'PageView');
     <option value="212400">Gorontalo</option>
     <option value="212401">Gresik</option>
     <option value="212402">Indramayu</option>
-
     <option value="212404">Jakarta Barat, Tambora</option>
     <option value="212405">Jakarta Selatan, Pesanggrahan</option>
     <option value="212406">Jakarta Utara, Cilincing</option>
     <option value="212407">Jakarta Utara, Pademangan</option>
     <option value="212408">Jakarta Utara, Tanjung Priok</option>
-
     <option value="212409">Jambi</option>
     <option value="212410">Jayapura</option>
     <option value="212411">Jember</option>
